@@ -1,29 +1,23 @@
-
-/* Typsnitt för hela sidan */
 * {
   font-family: Verdana, sans-serif;
 }
 
-/* Sidans bakgrund och text */
 body {
   background-color: #427fa6;
   color: black;
   margin: 20px;
 }
 
-/* Rubrik */
 header {
   text-align: center;
 }
 
-/* Två spalter med Grid */
 section {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
 
-/* Bakgrund på artiklarna och footern */
 article,
 footer {
   background-color: #a1c2e8;
@@ -31,27 +25,22 @@ footer {
   border-radius: 10px;
 }
 
-/* Bilder */
 img {
   max-width: 100%;
   height: auto;
 }
 
-/* Länkar */
 a {
   color: #174b70;
   text-decoration: none;
 }
-
 
 a:hover,
 a:focus {
   text-decoration: underline;
 }
 
-/* Footer */
 footer {
   margin-top: 20px;
   text-align: center;
 }
-
